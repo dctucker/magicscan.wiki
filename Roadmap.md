@@ -4,7 +4,7 @@ We'll discuss how this project should evolve here.
 
 ## Platform
 
-- Determine best glue library
+- Determine best glue language
   - Python, Java, C#
 - Choose a database
   - MySQL, SQLite, Access, SQL Server, PostGres
