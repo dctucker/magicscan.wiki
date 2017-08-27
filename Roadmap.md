@@ -2,6 +2,16 @@
 
 We'll discuss how this project should evolve here.
 
+## Platform
+
+- Determine best glue library
+  - Python, Java, C#
+- Choose a database
+  - MySQL, SQLite, Access, SQL Server, PostGres
+- Build a front-end (GUI)
+  - Browser-based, desktop, or mobile app
+  - Android, iOS, Windows, Mac, Linux
+
 ## Image scanning
 
 1. Scan images naïvely and compare against JSON database (done)
