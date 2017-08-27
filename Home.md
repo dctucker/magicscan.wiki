@@ -1,3 +1,3 @@
 Welcome to the magicscan wiki!
 
-Checkout the Roadmap.
+Checkout the [Roadmap](Roadmap).
